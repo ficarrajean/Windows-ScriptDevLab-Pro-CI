@@ -1,0 +1,26 @@
+# Local credentials and environment overrides (not a security boundary).
+.env
+.env.*
+!.env.example
+secrets/
+*.pfx
+*.p12
+*.key
+# Local/generated outputs; never commit confidential logs.
+/logs/
+/artifacts/
+/releases/
+/build/
+/dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.py[cod]
+node_modules/
+coverage/
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db

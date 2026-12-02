@@ -1,0 +1,23 @@
+# Defaults for new files. Preserve existing working formats.
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = false
+
+# UTF-8 without BOM; keep Batch/CMD content ASCII by default.
+[*.{bat,cmd}]
+end_of_line = crlf
+
+# Use UTF-8 BOM for new Windows PowerShell 5.1-compatible files.
+# A PowerShell 7-only target may use BOM-less UTF-8 by explicit decision.
+[*.{ps1,psm1,psd1}]
+charset = utf-8-bom
+end_of_line = crlf
+
+[*.{yml,yaml,json}]
+indent_size = 2
